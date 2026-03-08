@@ -105,3 +105,22 @@ export const smoothPath = (path: Coordinate[], distanceThresholdMeters: number =
     }
     return smoothed;
 };
+
+/**
+ * Computes total distance along a path in meters using Turf.js.
+ */
+export const computePathDistance = (path: Coordinate[]): number => {
+    if (path.length < 2) return 0;
+    const coords = path.map(p => [p.longitude, p.latitude]);
+    const line = turf.lineString(coords);
+    return turf.length(line, { units: 'meters' });
+};
+
+/**
+ * Estimates calories burned based on distance and duration.
+ * Rough estimate: ~60 calories per km for a 70kg person.
+ */
+export const estimateCalories = (distanceMeters: number): number => {
+    const km = distanceMeters / 1000;
+    return Math.round(km * 60);
+};

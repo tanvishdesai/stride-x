@@ -8,8 +8,13 @@
  * @module
  */
 
+import type * as fitness from "../fitness.js";
+import type * as leaderboard from "../leaderboard.js";
+import type * as mohallas from "../mohallas.js";
 import type * as runs from "../runs.js";
+import type * as seed from "../seed.js";
 import type * as territory from "../territory.js";
+import type * as users from "../users.js";
 
 import type {
   ApiFromModules,
@@ -18,8 +23,13 @@ import type {
 } from "convex/server";
 
 declare const fullApi: ApiFromModules<{
+  fitness: typeof fitness;
+  leaderboard: typeof leaderboard;
+  mohallas: typeof mohallas;
   runs: typeof runs;
+  seed: typeof seed;
   territory: typeof territory;
+  users: typeof users;
 }>;
 
 /**

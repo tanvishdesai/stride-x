@@ -1,0 +1,214 @@
+Total slides: 10
+Slide dimensions: 9144000 x 5143500
+
+============================================================
+SLIDE 1 (layout: DEFAULT, shapes: 6)
+    Run: 'StrideX' font=Arial size=457200 bold=True color=38BDF8
+  Shape 0 [Text 0] (AUTO_SHAPE (1)):
+    Text: 'StrideX'
+    Run: 'Location-Based Territory Claiming Mobile Application' font=Arial size=228600 bold=None color=CBD5E1
+  Shape 1 [Text 1] (AUTO_SHAPE (1)):
+    Text: 'Location-Based Territory Claiming Mobile Application'
+    Run: 'A Gamified Fitness Tracking App Using Real-Time GPS & Geospatial Computing' font=Arial size=171450 bold=None color=94A3B8
+  Shape 2 [Text 2] (AUTO_SHAPE (1)):
+    Text: 'A Gamified Fitness Tracking App Using Real-Time GPS & Geospatial Computing'
+    Run: 'Presented by:' font=Arial size=152400 bold=True color=CBD5E1
+    Run: ' Desai Tanvish' font=Arial size=152400 bold=None color=CBD5E1
+  Shape 3 [Text 3] (AUTO_SHAPE (1)):
+    Text: 'Presented by: Desai Tanvish'
+    Run: 'Guide: Prof. Palak Parmar' font=Arial size=133350 bold=None color=94A3B8
+  Shape 4 [Text 4] (AUTO_SHAPE (1)):
+    Text: 'Guide: Prof. Palak Parmar'
+    Run: 'Department of Information Technology, LDRP ITR, Gandhinagar • AY 2025-26' font=Arial size=133350 bold=None color=94A3B8
+  Shape 5 [Text 5] (AUTO_SHAPE (1)):
+    Text: 'Department of Information Technology, LDRP ITR, Gandhinagar • AY 2025-26'
+
+============================================================
+SLIDE 2 (layout: DEFAULT, shapes: 3)
+    Run: 'Introduction & Problem Statement' font=Arial size=342900 bold=True color=38BDF8
+  Shape 0 [Text 0] (AUTO_SHAPE (1)):
+    Text: 'Introduction & Problem Statement'
+    Run: 'What is StrideX?' font=Arial size=171450 bold=None color=CBD5E1
+  Shape 1 [Text 1] (AUTO_SHAPE (1)):
+    Text: 'What is StrideX?'
+    Run: 'Turns running/walking into a territory-claiming game' font=Arial size=152400 bold=None color=CBD5E1
+    Run: 'Closed-loop paths → enclosed area becomes your territory' font=Arial size=152400 bold=None color=CBD5E1
+    Run: 'Green' font=Arial size=152400 bold=None color=inherited
+    Run: ' = yours, ' font=Arial size=152400 bold=None color=CBD5E1
+    Run: 'Red' font=Arial size=152400 bold=None color=C40000
+    Run: ' = others → live competitive landscape' font=Arial size=152400 bold=None color=CBD5E1
+  Shape 2 [Text 2] (AUTO_SHAPE (1)):
+    Text: 'Turns running/walking into a territory-claiming game'
+    Text: 'Closed-loop paths → enclosed area becomes your territory'
+    Text: 'Green = yours, Red = others → live competitive landscape'
+
+============================================================
+SLIDE 3 (layout: DEFAULT, shapes: 2)
+  Shape 0 [Table 0] (TABLE (19)): (no text frame)
+    Run: 'Problems We Solve' font=Arial size=342900 bold=True color=38BDF8
+  Shape 1 [Text 0] (AUTO_SHAPE (1)):
+    Text: 'Problems We Solve'
+
+============================================================
+SLIDE 4 (layout: DEFAULT, shapes: 8)
+  Shape 0 [Text 0] (AUTO_SHAPE (1)): (empty)
+  Shape 1 [Text 1] (AUTO_SHAPE (1)): (empty)
+    Run: 'Technology Stack' font=Arial size=342900 bold=True color=38BDF8
+  Shape 2 [Text 2] (AUTO_SHAPE (1)):
+    Text: 'Technology Stack'
+    Run: 'Frontend' font=Arial size=190500 bold=True color=38BDF8
+  Shape 3 [Text 3] (AUTO_SHAPE (1)):
+    Text: 'Frontend'
+    Run: 'React Native + Expo' font=Arial size=152400 bold=True color=CBD5E1
+    Run: ' – Cross-platform mobile' font=Arial size=152400 bold=None color=CBD5E1
+    Run: 'TypeScript' font=Arial size=152400 bold=True color=CBD5E1
+    Run: ' – Type safety' font=Arial size=152400 bold=None color=CBD5E1
+    Run: 'react-native-maps' font=Arial size=152400 bold=True color=CBD5E1
+    Run: ' – Google Maps integration' font=Arial size=152400 bold=None color=CBD5E1
+  Shape 4 [Text 4] (AUTO_SHAPE (1)):
+    Text: 'React Native + Expo – Cross-platform mobile'
+    Text: 'TypeScript – Type safety'
+    Text: 'react-native-maps – Google Maps integration'
+    Run: 'Backend' font=Arial size=190500 bold=True color=38BDF8
+  Shape 5 [Text 5] (AUTO_SHAPE (1)):
+    Text: 'Backend'
+    Run: 'Convex' font=Arial size=152400 bold=True color=CBD5E1
+    Run: ' – Real-time Backend-as-a-Service' font=Arial size=152400 bold=None color=CBD5E1
+    Run: 'Serverless functions' font=Arial size=152400 bold=None color=CBD5E1
+    Run: 'Auto-generated TypeScript types' font=Arial size=152400 bold=None color=CBD5E1
+  Shape 6 [Text 6] (AUTO_SHAPE (1)):
+    Text: 'Convex – Real-time Backend-as-a-Service'
+    Text: 'Serverless functions'
+    Text: 'Auto-generated TypeScript types'
+  Shape 7 [Picture 9]: PICTURE
+
+============================================================
+SLIDE 5 (layout: DEFAULT, shapes: 3)
+  Shape 0 [Text 0] (AUTO_SHAPE (1)): (empty)
+    Run: 'Geospatial Engine' font=Arial size=342900 bold=True color=38BDF8
+  Shape 1 [Text 1] (AUTO_SHAPE (1)):
+    Text: 'Geospatial Engine'
+    Run: 'Turf.js (v7.3.3)' font=Arial size=171450 bold=True color=CBD5E1
+    Run: ' – Geospatial analysis library' font=Arial size=171450 bold=None color=CBD5E1
+    Run: 'expo-location' font=Arial size=171450 bold=True color=CBD5E1
+    Run: ' – High-accuracy GPS tracking' font=Arial size=171450 bold=None color=CBD5E1
+    Run: 'Key Features:' font=Arial size=171450 bold=True color=CBD5E1
+    Run: ' Loop detection, polygon extraction, area calculation, centroid computation' font=Arial size=171450 bold=None color=CBD5E1
+  Shape 2 [Text 2] (AUTO_SHAPE (1)):
+    Text: 'Turf.js (v7.3.3) – Geospatial analysis library'
+    Text: 'expo-location – High-accuracy GPS tracking'
+    Text: 'Key Features: Loop detection, polygon extraction, area calculation, centroid computation'
+
+============================================================
+SLIDE 6 (layout: DEFAULT, shapes: 3)
+    Run: 'How It Works' font=Arial size=342900 bold=True color=38BDF8
+  Shape 0 [Text 0] (AUTO_SHAPE (1)):
+    Text: 'How It Works'
+    Run: 'User presses "Start Run" → GPS tracks movement in real-time' font=Arial size=152400 bold=None color=CBD5E1
+    Run: 'Path rendered as blue polyline on map' font=Arial size=152400 bold=None color=CBD5E1
+    Run: 'User presses "Stop Run" → system checks for closed loops' font=Arial size=152400 bold=None color=CBD5E1
+    Run: 'If path intersects itself → Extract polygon(s)' font=Arial size=152400 bold=None color=CBD5E1
+    Run: 'Filter: area ≥ 50 sqm? → Calculate centroid' font=Arial size=152400 bold=None color=CBD5E1
+    Run: 'Save territory to Convex DB' font=Arial size=152400 bold=None color=CBD5E1
+    Run: 'Polygon appears on map for ALL users instantly' font=Arial size=152400 bold=None color=CBD5E1
+  Shape 1 [Text 1] (AUTO_SHAPE (1)):
+    Text: 'User presses "Start Run" → GPS tracks movement in real-time'
+    Text: 'Path rendered as blue polyline on map'
+    Text: 'User presses "Stop Run" → system checks for closed loops'
+    Text: 'If path intersects itself → Extract polygon(s)'
+    Text: 'Filter: area ≥ 50 sqm? → Calculate centroid'
+    Text: 'Save territory to Convex DB'
+    Text: 'Polygon appears on map for ALL users instantly'
+  Shape 2 [Picture 4]: PICTURE
+
+============================================================
+SLIDE 7 (layout: DEFAULT, shapes: 8)
+  Shape 0 [Text 0] (AUTO_SHAPE (1)): (empty)
+  Shape 1 [Text 1] (AUTO_SHAPE (1)): (empty)
+    Run: 'Database Design' font=Arial size=342900 bold=True color=38BDF8
+  Shape 2 [Text 2] (AUTO_SHAPE (1)):
+    Text: 'Database Design'
+    Run: 'Runs Table' font=Arial size=171450 bold=True color=38BDF8
+  Shape 3 [Text 3] (AUTO_SHAPE (1)):
+    Text: 'Runs Table'
+    Run: '_id:' font=Arial size=133350 bold=True color=CBD5E1
+    Run: ' Unique identifier' font=Arial size=133350 bold=None color=CBD5E1
+    Run: 'userId:' font=Arial size=133350 bold=True color=CBD5E1
+    Run: ' Who performed run' font=Arial size=133350 bold=None color=CBD5E1
+    Run: 'path:' font=Arial size=133350 bold=True color=CBD5E1
+    Run: ' GPS coordinates' font=Arial size=133350 bold=None color=CBD5E1
+    Run: 'distance:' font=Arial size=133350 bold=True color=CBD5E1
+    Run: ' Meters' font=Arial size=133350 bold=None color=CBD5E1
+    Run: 'startTime / endTime' font=Arial size=133350 bold=True color=CBD5E1
+  Shape 4 [Text 4] (AUTO_SHAPE (1)):
+    Text: '_id: Unique identifier'
+    Text: 'userId: Who performed run'
+    Text: 'path: GPS coordinates'
+    Text: 'distance: Meters'
+    Text: 'startTime / endTime'
+    Run: 'Territory Table' font=Arial size=171450 bold=True color=38BDF8
+  Shape 5 [Text 5] (AUTO_SHAPE (1)):
+    Text: 'Territory Table'
+    Run: '_id:' font=Arial size=133350 bold=True color=CBD5E1
+    Run: ' Unique identifier' font=Arial size=133350 bold=None color=CBD5E1
+    Run: 'coordinates:' font=Arial size=133350 bold=True color=CBD5E1
+    Run: ' Polygon vertices' font=Arial size=133350 bold=None color=CBD5E1
+    Run: 'center:' font=Arial size=133350 bold=True color=CBD5E1
+    Run: ' Geographic centroid' font=Arial size=133350 bold=None color=CBD5E1
+    Run: 'area:' font=Arial size=133350 bold=True color=CBD5E1
+    Run: ' Square meters (min: 50)' font=Arial size=133350 bold=None color=CBD5E1
+    Run: 'ownerId / claimedAt' font=Arial size=133350 bold=True color=CBD5E1
+  Shape 6 [Text 6] (AUTO_SHAPE (1)):
+    Text: '_id: Unique identifier'
+    Text: 'coordinates: Polygon vertices'
+    Text: 'center: Geographic centroid'
+    Text: 'area: Square meters (min: 50)'
+    Text: 'ownerId / claimedAt'
+  Shape 7 [Picture 9]: PICTURE
+
+============================================================
+SLIDE 8 (layout: DEFAULT, shapes: 2)
+    Run: 'Results & Achievements' font=Arial size=342900 bold=True color=38BDF8
+  Shape 0 [Text 0] (AUTO_SHAPE (1)):
+    Text: 'Results & Achievements'
+    Run: 'Real-Time GPS Tracking' font=Arial size=171450 bold=True color=CBD5E1
+    Run: ' – Smooth polyline traces user movement' font=Arial size=171450 bold=None color=CBD5E1
+    Run: 'Automated Loop Detection' font=Arial size=171450 bold=True color=CBD5E1
+    Run: ' – Identifies loops and filters GPS noise' font=Arial size=171450 bold=None color=CBD5E1
+    Run: 'Territory Persistence' font=Arial size=171450 bold=True color=CBD5E1
+    Run: ' – Claimed polygons appear for all users' font=Arial size=171450 bold=None color=CBD5E1
+    Run: 'Color-Coded Ownership' font=Arial size=171450 bold=True color=CBD5E1
+    Run: ' – Green (yours), Red (others)' font=Arial size=171450 bold=None color=CBD5E1
+  Shape 1 [Text 1] (AUTO_SHAPE (1)):
+    Text: 'Real-Time GPS Tracking – Smooth polyline traces user movement'
+    Text: 'Automated Loop Detection – Identifies loops and filters GPS noise'
+    Text: 'Territory Persistence – Claimed polygons appear for all users'
+    Text: 'Color-Coded Ownership – Green (yours), Red (others)'
+
+============================================================
+SLIDE 9 (layout: DEFAULT, shapes: 2)
+  Shape 0 [Table 0] (TABLE (19)): (no text frame)
+    Run: 'Future Enhancements' font=Arial size=342900 bold=True color=38BDF8
+  Shape 1 [Text 0] (AUTO_SHAPE (1)):
+    Text: 'Future Enhancements'
+
+============================================================
+SLIDE 10 (layout: DEFAULT, shapes: 6)
+    Run: 'Thank You!' font=Arial size=457200 bold=True color=38BDF8
+  Shape 0 [Text 0] (AUTO_SHAPE (1)):
+    Text: 'Thank You!'
+    Run: 'Questions?' font=Arial size=228600 bold=None color=CBD5E1
+  Shape 1 [Text 1] (AUTO_SHAPE (1)):
+    Text: 'Questions?'
+    Run: 'Key Contributions:' font=Arial size=171450 bold=None color=94A3B8
+  Shape 2 [Text 2] (AUTO_SHAPE (1)):
+    Text: 'Key Contributions:'
+    Run: 'Physical movement → dynamic territory creation' font=Arial size=152400 bold=None color=94A3B8
+  Shape 3 [Text 3] (AUTO_SHAPE (1)):
+    Text: 'Physical movement → dynamic territory creation'
+    Run: 'Real-time multiplayer via Convex' font=Arial size=152400 bold=None color=94A3B8
+  Shape 4 [Text 4] (AUTO_SHAPE (1)):
+    Text: 'Real-time multiplayer via Convex'
+    Run: 'Geospatial loop detection on mobile' font=Arial size=152400 bold=None color=94A3B8
+  Shape 5 [Text 5] (AUTO_SHAPE (1)):
+    Text: 'Geospatial loop detection on mobile'
